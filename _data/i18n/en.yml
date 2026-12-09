@@ -1,0 +1,101 @@
+language_name: English
+skip_link: Skip to main content
+nav:
+  features: Features
+  about: About
+  support: Support
+hero:
+  title: Medication management, made calm.
+  lede: CRX tracks your doses, reminds you at the times you set, and keeps a record you can bring to your doctor or pharmacist.
+  notify: Email me when CRX launches
+  coming_soon: Coming soon to the App Store for iPhone and iPad. We only use your email to tell you about the launch.
+  download: Download on the App Store
+demo:
+  aria: Try logging a dose with sample medications
+  period: Morning
+  count: DONE of TOTAL taken
+  mark: Mark taken
+  taken: Taken
+  note: Try it. These are sample medications, and nothing is saved.
+  meds:
+    - name: Levothyroxine
+      detail: 50 mcg at 7:00 AM
+    - name: Lisinopril
+      detail: 10 mg at 8:00 AM
+    - name: Metformin
+      detail: 500 mg at 8:00 AM
+due:
+  heading: When a dose is due
+  body: CRX reminds you at each time you set, and logging a dose takes one tap. The Today view shows what's next and what's done.
+  points:
+    - Daily, weekly, interval, and as-needed schedules
+    - Home Screen widgets and a Lock Screen Live Activity
+    - Siri shortcuts for logging without opening the app
+    - Your list, schedule, and logging work without a connection
+fill:
+  heading: When you fill a prescription
+  body: "Add a medication in one of three ways: scan the label on the bottle, scan the barcode on the box, or search the drug database. Check what CRX fills in, then set your times."
+  points:
+    - Search runs on RxNorm, from the U.S. National Library of Medicine
+    - Vitamins and supplements are matched against the NIH Dietary Supplement Label Database
+pill:
+  heading: When you need to check a pill or a refill
+  body: Each medication keeps its details together, so you can check the pill in your hand against your record and see when it's time to refill.
+  points:
+    - Color, shape, and imprint from FDA label data, plus up to six of your own photos
+    - A reminder a week before your supply runs out, based on your days' supply
+    - Expiry dates, and saved pharmacies you can call with a tap
+check:
+  heading: When you want to check a combination
+  body: CRX uses a cloud AI model to check your list for potential drug interactions, food interactions, and conflicts with allergies you've recorded, then flags anything worth raising with your doctor or pharmacist.
+  consent: >-
+    Before the first check, CRX shows what it sends and lets you accept or turn the checks off. The <a href="/privacy/">Privacy Policy</a> lists exactly what is sent.
+  notice: AI checks may not catch every interaction, and a missing warning does not mean a combination is safe. Always talk to your doctor or pharmacist before you change how you take a medication.
+feel:
+  heading: When you want to note how you feel
+  body: Recording a symptom takes a few taps. The Insights view then charts your doses and your symptoms side by side, over 7, 30, or 90 days.
+  health: If you turn on Apple Health, CRX can write your doses there and read vitals like blood pressure, glucose, weight, and heart rate.
+report:
+  heading: Before your appointment
+  body: The provider report puts your medications, dose history, refills, symptoms, and the drug safety analysis into one PDF for your doctor or pharmacist. You can also export your dose history as a CSV file.
+alt:
+  today: The CRX Today screen with four morning doses marked taken, and Metformin next at 8:00 PM with Taken and Skip buttons.
+  add: "The CRX Add Medication screen with three choices: Scan Prescription Label, Scan Barcode, and Enter Manually."
+  details: The CRX detail screen for Lisinopril showing pill color, shape, and imprint, a daily 8:00 schedule, and Supply and Refill options.
+  checkin: The CRX Today screen asking how you are today, with symptom buttons including pain, nausea, fatigue, headache, and dizziness.
+  insights: The CRX Insights screen showing 98 percent adherence over 30 days, a 12-day streak, and a daily adherence chart.
+  report: The CRX Provider Report screen with a date range of the past 30 days, template choices, and a Generate PDF button.
+access:
+  heading: Made to be easy to read and use
+  items:
+    - term: VoiceOver
+      body: Controls and medication details are labeled for VoiceOver.
+    - term: Dynamic Type
+      body: Text scales with your iOS setting, up through the accessibility sizes.
+    - term: Tap targets
+      body: Built to Apple's 44-point minimum.
+    - term: Seven languages
+      body: English, German, Spanish, French, Italian, Dutch, and Portuguese (Brazil).
+privacy:
+  heading: Your health data stays yours
+  items:
+    - term: No ads, no data sales
+      body: CRX shows no ads, uses no advertising identifiers, does no cross-app tracking, and never sells your health information.
+    - term: Upfront about AI
+      body: >-
+        Some AI features use the cloud. The <a href="/privacy/">Privacy Policy</a> lists what each one sends and the choices you have.
+    - term: Delete anytime
+      body: Delete your account right in the app, and your data is removed from our servers.
+closing:
+  heading: Hear when CRX launches
+  body: Send us an email and we'll let you know when CRX reaches the App Store. We only use your email for that.
+footer:
+  notice: CRX is not a medical device and does not provide medical advice. Always consult your physician or pharmacist about your medications. Reminders depend on your device and are not guaranteed. In an emergency, call 911.
+  badge_alt: Download CRX on the App Store
+  features: Features
+  about: About
+  support: Support
+  privacy: Privacy Policy
+  terms: Terms of Service
+  copyright: CRX by Insoc. All rights reserved.
+  languages: Languages

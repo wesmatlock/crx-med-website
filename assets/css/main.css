@@ -514,6 +514,25 @@ p {
   color: var(--ink-soft);
 }
 
+.footer-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.footer-languages a {
+  display: inline-block;
+  padding-block: 0.4rem;
+  color: var(--ink-soft);
+}
+
+.footer-languages a[aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
 .page {
   padding-block: clamp(2.5rem, 6vw, 4.5rem);
 }

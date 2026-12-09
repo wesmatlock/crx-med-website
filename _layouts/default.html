@@ -1,5 +1,10 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] | default: site.data.i18n.en -%}
+{%- assign home_path = '/' -%}
+{%- for l in site.data.languages -%}{%- if l.code == lang -%}{%- assign home_path = l.path -%}{%- endif -%}{%- endfor -%}
+{%- capture en_link -%}{% unless lang == 'en' %} hreflang="en"{% endunless %}{%- endcapture -%}
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{% if lang == 'en' %}{{ site.lang | default: "en-US" }}{% else %}{{ lang }}{% endif %}">
 
 <head>
   <meta charset="UTF-8">
@@ -13,6 +18,12 @@
   {% endif %}
 
   {% seo %}
+  {% if page.layout == 'home' %}
+  {% for l in site.data.languages %}
+  <link rel="alternate" hreflang="{{ l.code }}" href="{{ site.url }}{{ l.path }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
+  {% endif %}
 
   <link rel="preload" href="{{ '/assets/fonts/atkinson-hyperlegible-next-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
@@ -26,7 +37,7 @@
     "@context": "https://schema.org",
     "@type": "MobileApplication",
     "name": "{{ site.app.name }}",
-    "description": "{{ site.description }}",
+    "description": {{ t.description | default: site.description | jsonify }},
     "applicationCategory": "HealthApplication",
     "operatingSystem": "iOS",
     {% if site.app.app_id != "" %}
@@ -56,19 +67,20 @@
 </head>
 
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">{{ t.skip_link }}</a>
 
   <header class="site-header">
     <div class="wrap site-header-row">
-      <a class="brand" href="{{ "/" | relative_url }}">
+      <a class="brand" href="{{ home_path | relative_url }}">
         <img src="{{ '/assets/images/app-icon-96.webp' | relative_url }}" alt="" width="40" height="40">
         {{ site.app.name }}
       </a>
       <nav class="site-nav" aria-label="Main">
         {% for path in site.header_pages %}
           {% assign my_page = site.pages | where: "path", path | first %}
+          {% assign key = path | remove: '.md' %}
           {% if my_page.title %}
-            <a href="{{ my_page.url | relative_url }}"{% if page.url == my_page.url %} aria-current="page"{% endif %}>{{ my_page.title | escape }}</a>
+            <a href="{{ my_page.url | relative_url }}"{{ en_link }}{% if page.url == my_page.url %} aria-current="page"{% endif %}>{{ t.nav[key] | default: my_page.title | escape }}</a>
           {% endif %}
         {% endfor %}
       </nav>
@@ -81,21 +93,28 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="footer-notice">CRX is not a medical device and does not provide medical advice. Always consult your physician or pharmacist about your medications. Reminders depend on your device and are not guaranteed. In an emergency, call 911.</p>
+      <p class="footer-notice">{{ t.footer.notice }}</p>
       {% if site.app.status != "coming_soon" %}
       <a class="app-store-badge" href="{{ site.app.store_url }}" target="_blank" rel="noopener">
-        <img src="{{ '/assets/images/app-store-badge.svg' | relative_url }}" alt="Download CRX on the App Store" height="48">
+        {%- assign badge = '/assets/images/app-store-badge.svg' -%}
+        {%- unless lang == 'en' -%}{%- assign badge = '/assets/images/badges/app-store-' | append: lang | append: '.svg' -%}{%- endunless %}
+        <img src="{{ badge | relative_url }}" alt="{{ t.footer.badge_alt }}" height="48">
       </a>
       {% endif %}
       <ul class="footer-links">
-        <li><a href="/features/">Features</a></li>
-        <li><a href="/about/">About</a></li>
-        <li><a href="/support/">Support</a></li>
-        <li><a href="/privacy/">Privacy Policy</a></li>
-        <li><a href="/terms/">Terms of Service</a></li>
+        <li><a href="/features/"{{ en_link }}>{{ t.footer.features }}</a></li>
+        <li><a href="/about/"{{ en_link }}>{{ t.footer.about }}</a></li>
+        <li><a href="/support/"{{ en_link }}>{{ t.footer.support }}</a></li>
+        <li><a href="/privacy/"{{ en_link }}>{{ t.footer.privacy }}</a></li>
+        <li><a href="/terms/"{{ en_link }}>{{ t.footer.terms }}</a></li>
         <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
       </ul>
-      <p class="footer-copy">&copy; {{ 'now' | date: "%Y" }} CRX by Insoc. All rights reserved.</p>
+      <p class="footer-copy">&copy; {{ 'now' | date: "%Y" }} {{ t.footer.copyright }}</p>
+      <nav class="footer-languages" aria-label="{{ t.footer.languages }}">
+        {% for l in site.data.languages %}
+        <a href="{{ l.path | relative_url }}" lang="{{ l.code }}" hreflang="{{ l.code }}"{% if l.code == lang and page.layout == 'home' %} aria-current="page"{% endif %}>{{ site.data.i18n[l.code].language_name }}</a>
+        {% endfor %}
+      </nav>
     </div>
   </footer>
 

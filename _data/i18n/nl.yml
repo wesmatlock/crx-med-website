@@ -1,0 +1,103 @@
+language_name: Nederlands
+title: "Je medicijnen beheren, in alle rust"
+description: "CRX is een medicijn-app voor iOS. Voeg medicijnen toe door te zoeken of te scannen, krijg herinneringen voor je doses, leg symptomen vast en gebruik interactiecontroles die door AI worden ondersteund. Geen advertenties, geen verkoop van gegevens."
+skip_link: Naar de hoofdinhoud
+nav:
+  features: Functies
+  about: Over
+  support: Support
+hero:
+  title: Je medicijnen beheren, in alle rust.
+  lede: CRX houdt je doses bij, herinnert je op de tijden die je instelt en bewaart een overzicht dat je kunt meenemen naar je arts of apotheker.
+  notify: Mail me wanneer CRX uitkomt
+  coming_soon: Binnenkort in de App Store voor iPhone en iPad. We gebruiken je e-mailadres alleen om je over de lancering te informeren.
+  download: Download in de App Store
+demo:
+  aria: Probeer een dosis vast te leggen met voorbeeldmedicijnen
+  period: Ochtend
+  count: DONE van TOTAL ingenomen
+  mark: Als ingenomen markeren
+  taken: Ingenomen
+  note: Probeer het uit. Dit zijn voorbeeldmedicijnen en er wordt niets opgeslagen.
+  meds:
+    - name: Levothyroxine
+      detail: 50 mcg om 7:00 uur
+    - name: Lisinopril
+      detail: 10 mg om 8:00 uur
+    - name: Metformin
+      detail: 500 mg om 8:00 uur
+due:
+  heading: Wanneer het tijd is voor een dosis
+  body: CRX herinnert je aan elke tijd die je instelt, en een dosis vastleggen kost één tik. Het Vandaag-overzicht toont wat er aankomt en wat al gedaan is.
+  points:
+    - "Schema's: dagelijks, wekelijks, met een interval en zo nodig"
+    - Widgets op het beginscherm en een Live-activiteit op het toegangsscherm
+    - Siri-opdrachten om iets vast te leggen zonder de app te openen
+    - Je lijst, je schema en het vastleggen van doses werken ook zonder verbinding
+fill:
+  heading: Wanneer je een recept ophaalt
+  body: "Voeg een medicijn op een van deze drie manieren toe: scan het etiket op het flesje, scan de barcode op de doos of zoek in de medicijndatabase. Controleer wat CRX invult en stel daarna je tijden in."
+  points:
+    - Het zoeken werkt op RxNorm, van de National Library of Medicine van de VS
+    - Vitamines en supplementen worden vergeleken met de NIH Dietary Supplement Label Database
+pill:
+  heading: Wanneer je een pil of een hervulling wilt controleren
+  body: Elk medicijn houdt zijn gegevens bij elkaar, zodat je de pil in je hand kunt vergelijken met wat je hebt vastgelegd en kunt zien wanneer het tijd is voor een hervulling.
+  points:
+    - Kleur, vorm en inscriptie uit de etiketgegevens van de FDA, plus maximaal zes eigen foto's
+    - Een herinnering een week voordat je voorraad op is, berekend op basis van je dagenvoorraad
+    - Houdbaarheidsdatums en bewaarde apotheken die je met één tik kunt bellen
+check:
+  heading: Wanneer je een combinatie wilt controleren
+  body: CRX gebruikt een AI-model in de cloud om je lijst te controleren op mogelijke geneesmiddelinteracties, voedingsinteracties en conflicten met de allergieën die je hebt vastgelegd, en markeert alles wat het bespreken waard is met je arts of apotheker.
+  consent: >-
+    Vóór de eerste controle laat CRX zien wat er wordt verstuurd en kun je akkoord gaan of de controles uitzetten. Het <a href="/privacy/" hreflang="en">Privacybeleid</a> (in het Engels) vermeldt precies wat er wordt verstuurd.
+  notice: AI-controles vangen mogelijk niet elke interactie op, en een ontbrekende waarschuwing betekent niet dat een combinatie veilig is. Overleg altijd met je arts of apotheker voordat je verandert hoe je een medicijn inneemt.
+feel:
+  heading: Wanneer je wilt noteren hoe je je voelt
+  body: Een symptoom noteren kost een paar tikken. Het Inzichten-overzicht zet je doses en je symptomen vervolgens naast elkaar, over 7, 30 of 90 dagen.
+  health: Als je Apple Gezondheid inschakelt, kan CRX je doses daar vastleggen en vitale functies zoals bloeddruk, bloedglucose, gewicht en hartslag lezen.
+report:
+  heading: Vóór je afspraak
+  body: Het artsenrapport bundelt je medicijnen, je dosisgeschiedenis, hervullingen, symptomen en de analyse van geneesmiddelveiligheid in één PDF voor je arts of apotheker. Je kunt je dosisgeschiedenis ook exporteren als CSV-bestand.
+alt:
+  today: Het Vandaag-scherm van CRX met vier ochtenddoses die als ingenomen zijn gemarkeerd en Metformin als volgende medicijn om 20:00 uur, met de knoppen Ingenomen en Overslaan.
+  add: "Het scherm van CRX om een medicijn toe te voegen, met drie keuzes: Receptetiket scannen, Barcode scannen en Handmatig invoeren."
+  details: Het detailscherm voor Lisinopril in CRX met de kleur, vorm en inscriptie van de pil, een dagelijks schema om 8:00 uur en opties voor voorraad en hervulling.
+  checkin: Het Vandaag-scherm van CRX met de vraag hoe het vandaag met je gaat, met symptoomknoppen zoals pijn, misselijkheid, vermoeidheid, hoofdpijn en duizeligheid.
+  insights: Het Inzichten-scherm van CRX met 98 procent therapietrouw over 30 dagen, een reeks van 12 dagen en een grafiek van de dagelijkse therapietrouw.
+  report: Het scherm Zorgverlenerrapport van CRX met een periode van de afgelopen 30 dagen, sjabloonkeuzes en de knop PDF genereren.
+access:
+  heading: Gemaakt om makkelijk te lezen en te gebruiken
+  items:
+    - term: VoiceOver
+      body: Bedieningselementen en medicijngegevens hebben labels voor VoiceOver.
+    - term: Tekstgrootte
+      body: De tekst volgt je iOS-instelling, tot en met de toegankelijkheidsgroottes.
+    - term: Tikgebieden
+      body: Minimaal 44 punten, zoals Apple aanbeveelt.
+    - term: Zeven talen
+      body: Engels, Duits, Spaans, Frans, Italiaans, Nederlands en Portugees (Brazilië).
+privacy:
+  heading: Je gezondheidsgegevens blijven van jou
+  items:
+    - term: Geen advertenties, geen verkoop van gegevens
+      body: CRX toont geen advertenties, gebruikt geen reclame-ID's, volgt je niet tussen apps en verkoopt je gezondheidsgegevens nooit.
+    - term: Open over AI
+      body: >-
+        Sommige AI-functies gebruiken de cloud. Het <a href="/privacy/" hreflang="en">Privacybeleid</a> (in het Engels) vermeldt wat elke functie verstuurt en welke keuzes je hebt.
+    - term: Altijd te verwijderen
+      body: Verwijder je account direct in de app, en je gegevens worden van onze servers verwijderd.
+closing:
+  heading: Hoor wanneer CRX uitkomt
+  body: Stuur ons een e-mail en we laten je weten wanneer CRX in de App Store staat. We gebruiken je e-mailadres alleen daarvoor.
+footer:
+  notice: CRX is geen medisch hulpmiddel en geeft geen medisch advies. Raadpleeg altijd je arts of apotheker over je medicijnen. Herinneringen zijn afhankelijk van je apparaat en worden niet gegarandeerd. Bel bij een noodgeval 911 (of je lokale alarmnummer).
+  badge_alt: Download CRX in de App Store
+  features: Functies
+  about: Over
+  support: Support
+  privacy: Privacybeleid
+  terms: Servicevoorwaarden
+  copyright: CRX van Insoc. Alle rechten voorbehouden.
+  languages: Talen

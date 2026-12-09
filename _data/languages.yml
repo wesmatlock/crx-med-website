@@ -1,0 +1,14 @@
+- code: en
+  path: /
+- code: de
+  path: /de/
+- code: es
+  path: /es/
+- code: fr
+  path: /fr/
+- code: it
+  path: /it/
+- code: nl
+  path: /nl/
+- code: pt-BR
+  path: /pt-br/

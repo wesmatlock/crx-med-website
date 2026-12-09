@@ -1,0 +1,103 @@
+language_name: Deutsch
+title: "Medikamente verwalten, ganz in Ruhe"
+description: "CRX ist eine Medikamenten-App für iOS. Medikamente per Suche oder Scan hinzufügen, an Dosen erinnert werden, Symptome erfassen und KI-gestützte Wechselwirkungsprüfungen nutzen. Keine Werbung, kein Datenverkauf."
+skip_link: Zum Hauptinhalt springen
+nav:
+  features: Funktionen
+  about: Über CRX
+  support: Support
+hero:
+  title: Medikamente verwalten, ganz in Ruhe.
+  lede: CRX behält Ihre Dosen im Blick, erinnert Sie zu den Zeiten, die Sie festlegen, und führt eine Aufzeichnung, die Sie zu Ihrem Arzt oder Apotheker mitnehmen können.
+  notify: Per E-Mail benachrichtigen, wenn CRX erscheint
+  coming_soon: Demnächst im App Store für iPhone und iPad. Wir verwenden Ihre E-Mail-Adresse nur, um Sie über den Start zu informieren.
+  download: Im App Store laden
+demo:
+  aria: Probieren Sie mit Beispielmedikamenten aus, wie eine Dosis protokolliert wird
+  period: Morgen
+  count: DONE von TOTAL eingenommen
+  mark: Als eingenommen markieren
+  taken: Eingenommen
+  note: Probieren Sie es aus. Das sind Beispielmedikamente, und nichts wird gespeichert.
+  meds:
+    - name: Levothyroxine
+      detail: 50 mcg um 7:00 Uhr
+    - name: Lisinopril
+      detail: 10 mg um 8:00 Uhr
+    - name: Metformin
+      detail: 500 mg um 8:00 Uhr
+due:
+  heading: Wenn eine Dosis fällig ist
+  body: CRX erinnert Sie zu jeder Zeit, die Sie festlegen, und eine Dosis zu protokollieren kostet einen Tipp. Die Heute-Ansicht zeigt, was als Nächstes ansteht und was erledigt ist.
+  points:
+    - "Zeitpläne: täglich, wöchentlich, im Intervall und bei Bedarf"
+    - Widgets auf dem Home-Bildschirm und eine Live-Aktivität auf dem Sperrbildschirm
+    - Siri-Kurzbefehle, um zu protokollieren, ohne die App zu öffnen
+    - Ihre Liste, Ihr Zeitplan und die Protokollierung funktionieren auch ohne Verbindung
+fill:
+  heading: Wenn Sie ein Rezept einlösen
+  body: "Fügen Sie ein Medikament auf eine von drei Arten hinzu: Scannen Sie das Etikett auf dem Fläschchen, scannen Sie den Barcode auf der Packung oder suchen Sie in der Arzneimitteldatenbank. Prüfen Sie, was CRX ausfüllt, und legen Sie dann Ihre Einnahmezeiten fest."
+  points:
+    - Die Suche nutzt RxNorm, die Arzneimitteldatenbank der National Library of Medicine der USA
+    - Vitamine und Nahrungsergänzungsmittel werden mit der NIH Dietary Supplement Label Database abgeglichen
+pill:
+  heading: Wenn Sie eine Tablette oder eine Nachfüllung prüfen möchten
+  body: Jedes Medikament hält seine Angaben zusammen. So können Sie die Tablette in Ihrer Hand mit Ihrer Aufzeichnung vergleichen und sehen, wann eine Nachfüllung ansteht.
+  points:
+    - Farbe, Form und Prägung aus den Etikettdaten der FDA, dazu bis zu sechs eigene Fotos
+    - Eine Erinnerung eine Woche, bevor Ihr Vorrat aufgebraucht ist, berechnet aus Ihren Vorratstagen
+    - Verfallsdaten und gespeicherte Apotheken, die Sie mit einem Tipp anrufen können
+check:
+  heading: Wenn Sie eine Kombination prüfen möchten
+  body: CRX prüft Ihre Liste mit einem KI-Modell in der Cloud auf mögliche Wechselwirkungen, Lebensmittelwechselwirkungen und Konflikte mit den Allergien, die Sie erfasst haben, und markiert alles, was Sie mit Ihrem Arzt oder Apotheker besprechen sollten.
+  consent: >-
+    Vor der ersten Prüfung zeigt CRX, was gesendet wird, und Sie können zustimmen oder die Prüfungen ausschalten. Die <a href="/privacy/" hreflang="en">Datenschutzrichtlinie</a> (auf Englisch) führt genau auf, was gesendet wird.
+  notice: KI-Prüfungen erfassen möglicherweise nicht jede Wechselwirkung, und eine fehlende Warnung bedeutet nicht, dass eine Kombination sicher ist. Sprechen Sie immer mit Ihrem Arzt oder Apotheker, bevor Sie etwas an Ihrer Einnahme ändern.
+feel:
+  heading: Wenn Sie festhalten möchten, wie Sie sich fühlen
+  body: Ein Symptom zu erfassen kostet ein paar Tipps. Die Einblicke-Ansicht stellt Ihre Dosen und Ihre Symptome dann nebeneinander dar, über 7, 30 oder 90 Tage.
+  health: Wenn Sie Apple Health aktivieren, kann CRX Ihre Dosen dort eintragen und Vitalwerte wie Blutdruck, Blutzucker, Gewicht und Herzfrequenz lesen.
+report:
+  heading: Vor Ihrem Termin
+  body: Der Arztbericht fasst Ihre Medikamente, den Dosisverlauf, Nachfüllungen, Symptome und die Arzneimittelsicherheitsanalyse in einem PDF für Ihren Arzt oder Apotheker zusammen. Sie können Ihren Dosisverlauf auch als CSV-Datei exportieren.
+alt:
+  today: Die Heute-Ansicht von CRX mit vier als eingenommen markierten Morgendosen und Metformin als nächstem Medikament um 20:00 Uhr, mit den Tasten „Eingenommen“ und „Überspringen“.
+  add: "Der Bildschirm „Medikament hinzufügen“ von CRX mit drei Optionen: Rezeptetikett scannen, Barcode scannen und Manuell eingeben."
+  details: Die Detailansicht für Lisinopril in CRX mit Farbe, Form und Prägung der Tablette, einem täglichen Zeitplan um 8:00 Uhr sowie Optionen für Vorrat und Nachfüllung.
+  checkin: Die Heute-Ansicht von CRX mit der Frage, wie es Ihnen heute geht, und Symptomtasten wie Schmerz, Übelkeit, Müdigkeit, Kopfschmerzen und Schwindel.
+  insights: Die Einblicke-Ansicht von CRX mit 98 Prozent Therapietreue über 30 Tage, einer Serie von 12 Tagen und einem Diagramm der täglichen Therapietreue.
+  report: Der Bildschirm „Arztbericht“ von CRX mit dem Zeitraum der letzten 30 Tage, einer Auswahl an Vorlagen und der Taste „PDF generieren“.
+access:
+  heading: Gemacht, um gut lesbar und leicht bedienbar zu sein
+  items:
+    - term: VoiceOver
+      body: Bedienelemente und Medikamentenangaben sind für VoiceOver beschriftet.
+    - term: Textgröße
+      body: Der Text richtet sich nach Ihrer iOS-Einstellung, bis hin zu den Größen der Bedienungshilfen.
+    - term: Tippflächen
+      body: Mindestens 44 Punkt groß, wie von Apple empfohlen.
+    - term: Sieben Sprachen
+      body: Englisch, Deutsch, Spanisch, Französisch, Italienisch, Niederländisch und Portugiesisch (Brasilien).
+privacy:
+  heading: Ihre Gesundheitsdaten bleiben Ihre
+  items:
+    - term: Keine Werbung, kein Datenverkauf
+      body: CRX zeigt keine Werbung, nutzt keine Werbe-IDs, betreibt kein App-übergreifendes Tracking und verkauft Ihre Gesundheitsdaten niemals.
+    - term: Offen beim Thema KI
+      body: >-
+        Einige KI-Funktionen nutzen die Cloud. Die <a href="/privacy/" hreflang="en">Datenschutzrichtlinie</a> (auf Englisch) führt auf, was jede davon sendet und welche Wahl Sie haben.
+    - term: Jederzeit löschen
+      body: Löschen Sie Ihr Konto direkt in der App, und Ihre Daten werden von unseren Servern entfernt.
+closing:
+  heading: Erfahren Sie, wann CRX erscheint
+  body: Schreiben Sie uns eine E-Mail, und wir sagen Ihnen Bescheid, sobald CRX im App Store verfügbar ist. Wir verwenden Ihre E-Mail-Adresse nur dafür.
+footer:
+  notice: CRX ist kein Medizinprodukt und gibt keine medizinische Beratung. Sprechen Sie bei Fragen zu Ihren Medikamenten immer mit Ihrem Arzt oder Apotheker. Erinnerungen hängen von Ihrem Gerät ab und sind nicht garantiert. Wählen Sie im Notfall 911 (oder Ihre örtliche Notrufnummer).
+  badge_alt: CRX im App Store laden
+  features: Funktionen
+  about: Über CRX
+  support: Support
+  privacy: Datenschutzrichtlinie
+  terms: Nutzungsbedingungen
+  copyright: CRX von Insoc. Alle Rechte vorbehalten.
+  languages: Sprachen

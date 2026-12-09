@@ -1,0 +1,153 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] | default: site.data.i18n.en -%}
+{%- assign shots = '/assets/images/app/' -%}
+{%- unless lang == 'en' -%}{%- assign shots = shots | append: lang | append: '/' -%}{%- endunless -%}
+{%- capture notify_link -%}mailto:{{ site.email }}?subject=CRX%20Launch%20Notification{%- endcapture -%}
+<section class="wrap hero">
+  <div>
+    <h1>{{ t.hero.title }}</h1>
+    <p class="hero-lede">{{ t.hero.lede }}</p>
+    {% if site.app.status == "coming_soon" %}
+    <div class="hero-action">
+      <a class="btn" href="{{ notify_link }}">{{ t.hero.notify }}</a>
+    </div>
+    <p class="hero-note">{{ t.hero.coming_soon }}</p>
+    {% else %}
+    <div class="hero-action">
+      <a class="btn" href="{{ site.app.store_url }}" target="_blank" rel="noopener">{{ t.hero.download }}</a>
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="today" data-dose-demo data-label-mark="{{ t.demo.mark }}" data-label-taken="{{ t.demo.taken }}" data-count="{{ t.demo.count }}" role="group" aria-label="{{ t.demo.aria }}">
+    <div class="today-band">
+      <strong>{{ t.demo.period }}</strong>
+      <span data-dose-count aria-live="polite">{{ t.demo.count | replace: 'DONE', '0' | replace: 'TOTAL', t.demo.meds.size }}</span>
+    </div>
+    <ul>
+      {% for med in t.demo.meds %}
+      <li>
+        <div class="today-med"><strong>{{ med.name }}</strong><span>{{ med.detail }}</span></div>
+        <button type="button"><span data-dose-label>{{ t.demo.mark }}</span><span class="visually-hidden">: {{ med.name }}</span></button>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="today-note">{{ t.demo.note }}</p>
+  </div>
+</section>
+
+<section class="moment">
+  <div class="wrap moment-row">
+    <div class="moment-copy">
+      <h2>{{ t.due.heading }}</h2>
+      <p>{{ t.due.body }}</p>
+      <ul>
+        {% for point in t.due.points %}
+        <li>{{ point }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <figure class="phone">
+      <img src="{{ shots }}today.webp" width="660" height="1434" loading="lazy" decoding="async" alt="{{ t.alt.today }}">
+    </figure>
+  </div>
+</section>
+
+<section class="moment moment--flip">
+  <div class="wrap moment-row">
+    <div class="moment-copy">
+      <h2>{{ t.fill.heading }}</h2>
+      <p>{{ t.fill.body }}</p>
+      <ul>
+        {% for point in t.fill.points %}
+        <li>{{ point }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <figure class="phone">
+      <img src="{{ shots }}add.webp" width="660" height="1434" loading="lazy" decoding="async" alt="{{ t.alt.add }}">
+    </figure>
+  </div>
+</section>
+
+<section class="moment">
+  <div class="wrap moment-row">
+    <div class="moment-copy">
+      <h2>{{ t.pill.heading }}</h2>
+      <p>{{ t.pill.body }}</p>
+      <ul>
+        {% for point in t.pill.points %}
+        <li>{{ point }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <figure class="phone">
+      <img src="{{ shots }}details.webp" width="660" height="1434" loading="lazy" decoding="async" alt="{{ t.alt.details }}">
+    </figure>
+  </div>
+</section>
+
+<section class="moment">
+  <div class="wrap moment-solo">
+    <h2>{{ t.check.heading }}</h2>
+    <p>{{ t.check.body }}</p>
+    <p>{{ t.check.consent }}</p>
+    <p class="notice">{{ t.check.notice }}</p>
+  </div>
+</section>
+
+<section class="moment moment--flip">
+  <div class="wrap moment-row moment-row--pair">
+    <div class="moment-copy">
+      <h2>{{ t.feel.heading }}</h2>
+      <p>{{ t.feel.body }}</p>
+      <p>{{ t.feel.health }}</p>
+    </div>
+    <div class="phone phone-pair">
+      <img src="{{ shots }}checkin.webp" width="660" height="1434" loading="lazy" decoding="async" alt="{{ t.alt.checkin }}">
+      <img src="{{ shots }}insights.webp" width="660" height="1434" loading="lazy" decoding="async" alt="{{ t.alt.insights }}">
+    </div>
+  </div>
+</section>
+
+<section class="moment">
+  <div class="wrap moment-row">
+    <div class="moment-copy">
+      <h2>{{ t.report.heading }}</h2>
+      <p>{{ t.report.body }}</p>
+    </div>
+    <figure class="phone">
+      <img src="{{ shots }}report.webp" width="660" height="1434" loading="lazy" decoding="async" alt="{{ t.alt.report }}">
+    </figure>
+  </div>
+</section>
+
+<section class="facts-band">
+  <div class="wrap facts-band-row">
+    <h2>{{ t.access.heading }}</h2>
+    <dl class="facts">
+      {% for item in t.access.items %}
+      <div><dt>{{ item.term }}</dt><dd>{{ item.body }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+
+<section class="moment">
+  <div class="wrap facts-band-row">
+    <h2>{{ t.privacy.heading }}</h2>
+    <dl class="facts">
+      {% for item in t.privacy.items %}
+      <div><dt>{{ item.term }}</dt><dd>{{ item.body }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+
+{% if site.app.status == "coming_soon" %}
+<section class="wrap closing">
+  <h2>{{ t.closing.heading }}</h2>
+  <p>{{ t.closing.body }}</p>
+  <a class="btn" href="{{ notify_link }}">{{ t.hero.notify }}</a>
+</section>
+{% endif %}

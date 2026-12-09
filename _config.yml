@@ -51,3 +51,4 @@ exclude:
   - vendor/ruby/
   - README.md
   - CLAUDE.md
+  - scripts/
